@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Suraj Singh</h1>
 
 <p align="center">
-  <b>Full-Stack Developer &nbsp;|&nbsp; AI Engineer &nbsp;|&nbsp; Cybersecurity</b>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB+Full-Stack+Developer;%F0%9F%A4%96+AI+Engineer;%F0%9F%9B%A1%EF%B8%8F+Cybersecurity+Explorer;%F0%9F%9A%80+Building+Real-World+Projects" alt="Full-Stack Developer | AI Engineer | Cybersecurity">
 </p>
 
 <p align="center">
