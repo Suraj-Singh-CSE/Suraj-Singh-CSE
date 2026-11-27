@@ -4,12 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB+Full-Stack+Developer;%F0%9F%A4%96+AI+Engineer;%F0%9F%9B%A1%EF%B8%8F+Cybersecurity+Explorer;%F0%9F%9A%80+Building+Real-World+Projects" alt="Full-Stack Developer | AI Engineer | Cybersecurity">
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/suraj-singh-tech/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:surajsingh2002india@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://leetcode.com/u/SurajsinghCSE/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
-</p>
-
 ---
 
 ### 👨‍💻 About me
@@ -70,10 +64,19 @@ public class Suraj {
 - 🚩 Cleared round 1 of **Smart India Hackathon** (Gear Up Season 3)
 - 🧠 **350+** DSA problems solved · ⭐ **4-star** HackerRank in C and C++
 
-<p>
-  <a href="https://leetcode.com/u/SurajsinghCSE/">LeetCode</a> ·
-  <a href="https://codeforces.com/profile/SurajsinghCSE">Codeforces</a> ·
-  <a href="https://www.codechef.com/users/surajsingh2002">CodeChef</a> ·
-  <a href="https://www.geeksforgeeks.org/profile/surajsingh7b6l">GeeksforGeeks</a> ·
-  <a href="https://www.hackerrank.com/profile/surajsingh2002i1">HackerRank</a>
+---
+
+### 📫 Let's connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/suraj-singh-tech/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:surajsingh2002india@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <br>
+  <a href="https://leetcode.com/u/SurajsinghCSE/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+  <a href="https://codeforces.com/profile/SurajsinghCSE"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"></a>
+  <a href="https://www.codechef.com/users/surajsingh2002"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"></a>
+  <a href="https://www.geeksforgeeks.org/profile/surajsingh7b6l"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"></a>
+  <a href="https://www.hackerrank.com/profile/surajsingh2002i1"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank"></a>
 </p>
+
+<p align="center"><i>Open to SDE, full-stack and AI roles — feel free to reach out!</i></p>
