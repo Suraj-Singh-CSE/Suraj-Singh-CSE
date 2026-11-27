@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Suraj Singh</h1>
 
 <p align="center">
-  <b>Software Developer</b> · Full-Stack & AI Apps · B.Tech CSE '26 · Bangalore, India
+  <b>Full-Stack Developer &nbsp;|&nbsp; AI Engineer &nbsp;|&nbsp; Cybersecurity</b>
 </p>
 
 <p align="center">
@@ -16,9 +16,9 @@
 
 ```java
 public class Suraj {
-    String role     = "Software Developer";
+    String role     = "Full-Stack Developer · AI Engineer";
     String building = "DataBridge AI — an AI copilot for messy customer data";
-    String learning = "System design & scalable backends";
+    String learning = "System design & cybersecurity";
     int    dsa      = 350;   // problems solved across 4 platforms
     String funFact  = "Inter-school chess champion ♟️";
 }
@@ -48,6 +48,8 @@ public class Suraj {
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" alt="Nmap">
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
 </p>
 
