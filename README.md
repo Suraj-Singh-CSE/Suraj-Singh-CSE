@@ -43,4 +43,6 @@ public class Suraj {
 
 ### 📫 Let's connect
 
+[LinkedIn](https://www.linkedin.com/in/suraj-singh-tech/) · [Email](mailto:surajsingh2002india@gmail.com)
+
 **Coding profiles** — [LeetCode](https://leetcode.com/u/SurajsinghCSE/) · [Codeforces](https://codeforces.com/profile/SurajsinghCSE) · [CodeChef](https://www.codechef.com/users/surajsingh2002) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/surajsingh7b6l) · [HackerRank](https://www.hackerrank.com/profile/surajsingh2002i1)
