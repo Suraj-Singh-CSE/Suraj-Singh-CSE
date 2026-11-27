@@ -1,48 +1,77 @@
-## Hi, I'm Suraj 👋
+<h1 align="center">Hi 👋, I'm Suraj Singh</h1>
 
-**Software developer** · B.Tech CSE '26 · Bangalore, India
+<p align="center">
+  <b>Software Developer</b> · Full-Stack & AI Apps · B.Tech CSE '26 · Bangalore, India
+</p>
 
-I build full-stack and AI-powered web apps: React on the front, Node.js and Python on the back,
-and LLMs where they actually help. 350+ DSA problems solved along the way.
+<p align="center">
+  <a href="https://www.linkedin.com/in/suraj-singh-tech/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:surajsingh2002india@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://leetcode.com/u/SurajsinghCSE/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+</p>
+
+---
+
+### 👨‍💻 About me
 
 ```java
 public class Suraj {
     String role     = "Software Developer";
-    String[] stack  = { "Java", "TypeScript", "Python", "React", "Node.js", "FastAPI" };
     String building = "DataBridge AI — an AI copilot for messy customer data";
     String learning = "System design & scalable backends";
+    int    dsa      = 350;   // problems solved across 4 platforms
     String funFact  = "Inter-school chess champion ♟️";
 }
 ```
 
-### 🚀 Featured work
+### 🛠️ Tech stack
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <br>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  <br>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API">
+  <br>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
+</p>
+
+### 🚀 Featured projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[DataBridge AI](https://github.com/Suraj-Singh-CSE/databridge-ai)** | Turns messy CRM, billing and support exports into one clean customer table: AI maps columns, matches duplicates, builds golden records and tests the SQL, with no raw personal data sent to the LLM | React · TypeScript · Node.js · FastAPI · Celery · Redis · MongoDB · Gemini |
-| **[AgroVision](https://github.com/Suraj-Singh-CSE/Agro-Vision-Project)** | AI farming assistant: crop-disease detection from leaf images, weather forecasts and farming tips | TensorFlow · OpenCV · React · Node.js · MongoDB |
-| **[Elite Cloak Room](https://github.com/Suraj-Singh-CSE/Elite-Cloack-Room-)** | Cloakroom booking platform for a university campus, designed in Figma | React · Node.js · Express · MongoDB |
+| **[DataBridge AI](https://github.com/Suraj-Singh-CSE/databridge-ai)** | Turns messy CRM, billing and support exports into one clean customer table: AI maps columns, matches duplicates, builds golden records and tests the SQL. No raw personal data reaches the LLM. | React · TypeScript · Node.js · FastAPI · Celery · Redis · MongoDB · Gemini |
+| **[AgroVision](https://github.com/Suraj-Singh-CSE/Agro-Vision-Project)** | AI farming assistant: detects crop diseases from leaf photos, with weather forecasts and farming tips | TensorFlow · OpenCV · React · Node.js · MongoDB |
+| **[Elite Cloak Room](https://github.com/Suraj-Singh-CSE/Elite-Cloack-Room-)** | Campus cloakroom booking platform, designed in Figma | React · Node.js · Express · MongoDB |
 | **[SpyNet](https://github.com/Suraj-Singh-CSE/SpyNet)** | Desktop AI assistant that pops up on a hotkey and answers with ChatGPT or Gemini | Python · OpenAI & Gemini APIs |
 
-<sub>Also: [Sorting Visualizer](https://github.com/Suraj-Singh-CSE/Sorting-Visualizer) (Java Swing) · [Sudoku Solver](https://github.com/Suraj-Singh-CSE/Sudoku-Solver) (backtracking, Java) · [PulseBoard](https://github.com/Suraj-Singh-CSE/PulseBoard) (real-time feedback dashboard)</sub>
-
-### 🛠️ Tech
-
-**Languages** — Java · Python · TypeScript · JavaScript · C++
-**Frontend** — React · Tailwind CSS · HTML/CSS · Figma
-**Backend** — Node.js · Express · FastAPI · REST APIs
-**Data & AI** — MongoDB · MySQL · Redis · LLM APIs (Gemini, OpenAI) · TensorFlow · OpenCV
-**Tools** — Git · Docker · Linux · Render
+<sub>Also: [Sorting Visualizer](https://github.com/Suraj-Singh-CSE/Sorting-Visualizer) (Java Swing) · [Sudoku Solver](https://github.com/Suraj-Singh-CSE/Sudoku-Solver) (backtracking) · [PulseBoard](https://github.com/Suraj-Singh-CSE/PulseBoard) (real-time feedback dashboard)</sub>
 
 ### 🏆 Highlights
 
-- 🥈 1st runner-up, **Code Carvan 2.0** hackathon
-- Qualified round 1 of **Smart India Hackathon** (Gear Up Season 3)
-- **350+** DSA problems across LeetCode, CodeChef, GeeksforGeeks and Codeforces
-- ⭐⭐⭐⭐ HackerRank in C and C++
+- 🥈 **1st runner-up**, Code Carvan 2.0 hackathon
+- 🚩 Cleared round 1 of **Smart India Hackathon** (Gear Up Season 3)
+- 🧠 **350+** DSA problems solved · ⭐ **4-star** HackerRank in C and C++
 
-### 📫 Let's connect
-
-[LinkedIn](https://www.linkedin.com/in/suraj-singh-tech/) · [Email](mailto:surajsingh2002india@gmail.com)
-
-**Coding profiles** — [LeetCode](https://leetcode.com/u/SurajsinghCSE/) · [Codeforces](https://codeforces.com/profile/SurajsinghCSE) · [CodeChef](https://www.codechef.com/users/surajsingh2002) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/surajsingh7b6l) · [HackerRank](https://www.hackerrank.com/profile/surajsingh2002i1)
+<p>
+  <a href="https://leetcode.com/u/SurajsinghCSE/">LeetCode</a> ·
+  <a href="https://codeforces.com/profile/SurajsinghCSE">Codeforces</a> ·
+  <a href="https://www.codechef.com/users/surajsingh2002">CodeChef</a> ·
+  <a href="https://www.geeksforgeeks.org/profile/surajsingh7b6l">GeeksforGeeks</a> ·
+  <a href="https://www.hackerrank.com/profile/surajsingh2002i1">HackerRank</a>
+</p>
